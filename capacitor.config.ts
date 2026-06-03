@@ -1,7 +1,8 @@
+
 import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: "co.median.ios.yekwyew",
+  appId: "app.lovable.platformcrosser",
   appName: "Platform Crosser",
   webDir: "capacitor-web",
   server: {
